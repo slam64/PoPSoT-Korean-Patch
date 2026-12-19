@@ -2,7 +2,7 @@
 
 **Prince of Persia: The Sands of Time — Korean language pack for OpenJade**
 
-> **v0.9.1** · 한글화: **슬램백호**
+> **v0.9.2** · 한글화: **슬램백호**
 > 어색한 번역, 오역, 자막 타이밍, 깨지는 글자를 발견하시면 [이슈](../../issues)로 알려 주세요.
 
 <p align="center">
@@ -31,7 +31,7 @@
 
 ## 다운로드
 
-[**Releases**](../../releases/latest)에서 `PoPSoT_Korean_OpenJade_v0.9.1.zip`을 받으세요.
+[**Releases**](../../releases/latest)에서 `PoPSoT_Korean_OpenJade_v0.9.2.zip`을 받으세요.
 
 > **추천은 '한국어 음성 + 한국어 자막'입니다.** 다만 한국어 음성(더빙) 파일은 저작권 때문에 이 팩에 들어 있지 않습니다. 국내 정식판의 음성 파일(정식판 설치 폴더, 또는 정식판에서 뽑은 `Sound`·`Video` 폴더)을 준비하면 설치 프로그램이 확인해서 넣어 줍니다. ([6단계](#6단계-한국어-음성-파일-준비-추천))
 
@@ -50,17 +50,19 @@
 
 | | 한국어 음성 + 한국어 자막 (추천) | 영어 음성 + 한국어 자막 |
 |---|---|---|
-| 게임 안 이름 | `한국어 (한국어 음성)` | `한국어 (영어 음성)` |
+| 게임 안 이름 | `Korean (Korean Voice)` | `Korean (English Voice)` |
 | 음성·영상 | 국내 정식판 한국어 더빙 (영상 6편 포함) | 원작 영어 음성 |
 | 자막 | 더빙 대사를 그대로 받아 적음 | 영어 원문에서 새로 번역 |
 | 용어 | 단도, 대왕, 황혼의 탑, 대신 (더빙 그대로) | 단검, 마하라자, 새벽의 탑, 재상 |
 | 필요한 것 | 이 팩 + 국내 정식판의 음성 파일 | 이 팩만 |
 | 이런 분께 | 그 시절 더빙으로 다시 즐기고 싶은 분 | 원작 영어 연기를 좋아하는 분, 정식판 파일이 없는 분 |
 
+게임 안 이름(= `Languages` 아래 폴더 이름)은 OpenJade 1.1부터 영어로 써야 해서 v0.9.2부터 영어 이름입니다. v0.9.1 이하는 `한국어 (한국어 음성)`·`한국어 (영어 음성)`이었고, 새 `INSTALL.bat`이 알아서 옮겨 줍니다.
+
 메뉴와 튜토리얼은 두 쪽이 같습니다. 저장 지점 이름 중 대사를 인용한 8개만 각자의 대사에 맞췄습니다(한국어 음성판은 정식판 문구 그대로).
 
 <p align="center">
-  <img src="docs/images/language.jpg" width="49%" alt="설정 → OpenJade → 언어: 텍스트 언어 한국어 (한국어 음성)">
+  <img src="docs/images/language.jpg" width="49%" alt="설정 → OpenJade → 언어: 텍스트 언어 Korean (Korean Voice)">
   <img src="docs/images/load.jpg" width="49%" alt="한국어 불러오기 화면 (저장 지점 이름)">
 </p>
 
@@ -72,7 +74,7 @@
 |---|---|
 | **페르시아의 왕자: 시간의 모래** PC판 | Steam판(영어)으로 확인했습니다. |
 | **PoP Mod Manager** (무료) | OpenJade 설치와 원작 버그 수정 모드를 한 번에 처리합니다. [GitHub](https://github.com/kaminoer/PoP-Mod-Manager/releases) |
-| **OpenJade 1.0.0** | PoP Mod Manager가 받아서 설치해 줍니다. 직접 설치해도 됩니다. [GitHub](https://github.com/dekamaru/openjade) |
+| **OpenJade 1.1.1** (1.0.0도 됨) | PoP Mod Manager가 받아서 설치해 줍니다. 직접 설치해도 됩니다. [GitHub](https://github.com/dekamaru/openjade) |
 | **이 한국어 팩** | [Releases](../../releases/latest)의 zip |
 | Windows 10/11 64비트 | |
 
@@ -137,8 +139,8 @@
    - PMM이 제안하는 기본 경로를 그대로 쓰는 것을 추천합니다: `D:\SteamLibrary\steamapps\common\Prince of Persia The Sands of Time (OpenJade)`
    - ⚠️ **원래 게임 폴더 안쪽**(예: `...\Prince of Persia The Sands of Time\OpenJade`)은 고를 수 없습니다. 주황색 경고 *"Pick a folder outside the game's own installation"*이 뜨고 설치 버튼이 켜지지 않습니다.
 3. **Sands of Time Essential Fixes**를 더하는 항목은 **켜 둔 채로** 둡니다. PMM 제작진이 만든 OpenJade용 원작 버그 수정입니다.
-4. **Copy game & install OpenJade**를 누릅니다. 게임 데이터를 복사하고, GitHub에서 OpenJade 1.0.0을 받아 설치한 뒤 Essential Fixes까지 적용합니다(1~2분).
-5. 위쪽에 **Mods applied**, **OpenJade 1.0.0**, 목록에 **Sands of Time Essential Fixes — Applied**가 보이면 성공입니다.
+4. **Copy game & install OpenJade**를 누릅니다. 게임 데이터를 복사하고, GitHub에서 최신 OpenJade를 받아 설치한 뒤 Essential Fixes까지 적용합니다(1~2분).
+5. 위쪽에 **Mods applied**, **OpenJade 1.1.1**(그때의 최신 버전), 목록에 **Sands of Time Essential Fixes — Applied**가 보이면 성공입니다.
 
 > 💡 OpenJade의 세이브는 OpenJade 폴더의 `Profiles`에 따로 저장됩니다. 원래 게임의 세이브와는 섞이지 않습니다.
 
@@ -174,7 +176,7 @@ Video\cine_010.int  cine_110.int  cine_730.int  cine_750.int  cine_820.int  cine
 
 ### 7단계. 한국어 팩 설치
 
-1. [Releases](../../releases/latest)에서 받은 `PoPSoT_Korean_OpenJade_v0.9.1.zip`을 **아무 곳에나** 풉니다.
+1. [Releases](../../releases/latest)에서 받은 `PoPSoT_Korean_OpenJade_v0.9.2.zip`을 **아무 곳에나** 풉니다.
    - OpenJade 폴더 안에 풀어도 됩니다. 그러면 설치 프로그램이 그 폴더를 바로 씁니다.
 2. 게임이 꺼진 상태에서 **`INSTALL.bat`**을 실행합니다.
    - OpenJade 폴더를 자동으로 찾습니다(Steam 라이브러리, PMM 설정). 여러 곳에서 찾으면 번호를 고르고, 못 찾으면 폴더를 고르는 창이 뜹니다.
@@ -206,14 +208,14 @@ Steam의 **[플레이]** 버튼은 원래 게임을 실행합니다. Steam에서
 1. 로고 영상 뒤 프로필을 고르거나 새로 만들면 메인 메뉴가 **한국어**로 나옵니다.
 2. **설정 → 그래픽**에서 해상도와 전체 화면을 맞추세요. OpenJade 전용 그래픽 설정은 **설정 → OpenJade → 그래픽**에 있습니다.
 3. **설정 → OpenJade → 언어**에서 확인합니다.
-   - **텍스트 언어**: `한국어 (한국어 음성)` 또는 `한국어 (영어 음성)`
+   - **텍스트 언어**: `Korean (Korean Voice)` 또는 `Korean (English Voice)`
    - **음성 언어**: 따로 고르지 마세요. 고르지 않으면 텍스트 언어를 따라가서, 한국어 음성판이면 한국어 더빙, 영어 음성판이면 영어 음성이 나옵니다.
 
 설치 끝! 즐거운 플레이 되세요.
 
 ## 게임을 더 편하게 즐기는 팁
 
-- **두 한국어 오가기** — **메인 메뉴의 설정 → OpenJade → 언어 → 텍스트 언어**에서 `한국어 (영어 음성)` ↔ `한국어 (한국어 음성)`을 바꿉니다. 음성과 영상도 함께 바뀝니다. 텍스트 언어는 메인 메뉴의 설정에서만 바꿀 수 있습니다.
+- **두 한국어 오가기** — **메인 메뉴의 설정 → OpenJade → 언어 → 텍스트 언어**에서 `Korean (English Voice)` ↔ `Korean (Korean Voice)`을 바꿉니다. 음성과 영상도 함께 바뀝니다. 텍스트 언어는 메인 메뉴의 설정에서만 바꿀 수 있습니다.
 - **음성 언어를 직접 고르면** 그 음성으로 고정됩니다(텍스트 언어를 바꿔도 음성이 그대로). 다시 텍스트 언어를 따라가게 하려면 게임을 끈 상태에서 `INSTALL.bat`을 다시 실행하세요(`settings.ini`의 `[sound] voice_pack` 줄을 지워 줍니다). 일부러 섞어 쓰는 것도 됩니다(예: 영어 음성판 자막 + 한국어 더빙).
 - **자막·글자 설정** — 같은 화면에서 자막 표시(꺼짐 / 전체 / 컷신만), 화자 이름(켜짐/꺼짐), 글자 크기(75~150%), 글자 배경과 배경 불투명도를 바꿀 수 있습니다.
 - **게임패드** — **설정 → 조작**에서 버튼 아이콘, 진동, 게임패드 감도를 바꿀 수 있습니다.
@@ -226,17 +228,17 @@ Steam의 **[플레이]** 버튼은 원래 게임을 실행합니다. Steam에서
 ## 문제 해결
 
 <details>
-<summary><b>텍스트 언어 목록에 "한국어 (한국어 음성)"이 없어요</b></summary>
+<summary><b>텍스트 언어 목록에 "Korean (Korean Voice)"이 없어요</b></summary>
 
 한국어 음성 파일을 넣지 않고 설치한 경우입니다(영어 음성판만 설치됨). [6단계](#6단계-한국어-음성-파일-준비-추천)의 파일을 준비해 `INSTALL.bat`을 다시 실행하고, "한국어 음성 파일을 고를까요?"에서 `y`를 누르세요.
 </details>
 
 <details>
-<summary><b>영어 음성판(한국어 (영어 음성))에서도 한국어 음성이 나와요</b></summary>
+<summary><b>영어 음성판(Korean (English Voice))에서도 한국어 음성이 나와요</b></summary>
 
 원래 게임 폴더에 한국어 음성을 덮어씌운 채로 OpenJade를 설치해서, OpenJade 폴더의 기본 음성까지 한국어가 된 경우입니다. v0.9.1부터는 `INSTALL.bat`이 이 상태를 찾아 알려 줍니다.
 
-1. 먼저 `INSTALL.bat`을 실행해 그 한국어 음성으로 '한국어 (한국어 음성)'을 설치해 둡니다(설치 프로그램이 OpenJade 폴더의 한국어 음성을 찾아 물어봅니다).
+1. 먼저 `INSTALL.bat`을 실행해 그 한국어 음성으로 'Korean (Korean Voice)'을 설치해 둡니다(설치 프로그램이 OpenJade 폴더의 한국어 음성을 찾아 물어봅니다).
 2. Steam에서 원래 게임 폴더를 **게임 파일 무결성 확인**으로 원본(영어)으로 되돌립니다.
 3. 원래 게임 폴더의 `Sound\soundlocal.big`, `Sound\soundlocal.fat`, `Video\cine_010·110·730·750·820·830.int`를 OpenJade 폴더의 같은 자리에 덮어씁니다.
 </details>
@@ -286,9 +288,15 @@ Steam 게임 폴더(또는 OpenJade 폴더)의 `soundlocal.big`을 고른 경우
 </details>
 
 <details>
+<summary><b>언어 목록의 한국어 이름이 <code>í•œêµ­ì–´ (…)</code>처럼 깨져 보여요</b></summary>
+
+OpenJade 1.1 이상에 v0.9.1 이하 한국어 팩(폴더 이름 `한국어 (…)`)을 쓰는 경우입니다. OpenJade 1.1부터는 언어 폴더 이름을 영어로 써야 합니다. 게임을 끈 상태에서 v0.9.2 이상의 `INSTALL.bat`을 실행하면 폴더를 `Korean (…)`으로 옮기고 `settings.ini`도 맞춰 줍니다. 넣어 둔 한국어 음성은 그대로 씁니다.
+</details>
+
+<details>
 <summary><b>저장할 때 확인 창이 영어로 나와요</b></summary>
 
-"Do you want to save the game? / Yes / No / Repeat vision" 창은 게임 데이터 안의 문구라 언어 팩으로는 바꿀 수 없습니다. [알려진 한계](#알려진-한계)를 보세요.
+"Do you want to save the game? / Yes / No / Repeat vision" 창은 OpenJade 1.1.1부터 언어 팩으로 번역할 수 있게 되어, v0.9.2부터 한국어("게임을 저장하시겠습니까?" / 환영 다시 보기)로 나옵니다. OpenJade 1.0.0에서는 영어로 나옵니다. PMM의 OpenJade 화면에서 OpenJade를 업데이트하세요.
 </details>
 
 <details>
@@ -308,17 +316,18 @@ Steam 게임 폴더(또는 OpenJade 폴더)의 `soundlocal.big`을 고른 경우
 
 ## 업데이트와 제거
 
-- **한국어 팩 새 버전** — 새 zip을 받아 새 `INSTALL.bat`만 실행하면 됩니다. 이전 버전 위에 그대로 설치되고, 이미 넣은 한국어 음성은 다시 고르지 않아도 그대로 씁니다.
-- **OpenJade 새 버전** — PMM의 OpenJade 화면에서 업데이트할 수 있습니다. 업데이트 뒤 한국어가 안 나오면 `INSTALL.bat`을 다시 실행하세요. 이 팩은 OpenJade 1.0.0에 맞춰 만들었습니다. 새 버전에서 새로 생긴 문장은 영어로 나오거나 자막이 나오지 않을 수 있습니다.
+- **한국어 팩 새 버전** — 새 zip을 받아 새 `INSTALL.bat`만 실행하면 됩니다. 이전 버전 위에 그대로 설치되고, 이미 넣은 한국어 음성은 다시 고르지 않아도 그대로 씁니다. v0.9.1 이하에서 올리면 폴더 이름(`한국어 (…)` → `Korean (…)`)과 `settings.ini`도 알아서 옮깁니다.
+- **OpenJade 새 버전** — PMM의 OpenJade 화면에서 업데이트할 수 있습니다. 업데이트 뒤 한국어가 안 나오면 `INSTALL.bat`을 다시 실행하세요. 이 팩은 OpenJade 1.1.1에 맞춰 만들었고 1.0.0에서도 됩니다. 더 새 버전에서 새로 생긴 문장은 영어로 나오거나 자막이 나오지 않을 수 있습니다.
 - **제거** — `UNINSTALL.bat`을 실행하면 한국어 팩(복사해 넣은 한국어 음성 포함)을 지우고 `settings.ini`를 설치 전 언어로 되돌립니다. OpenJade 자체를 지우려면 PMM에서 연결을 끊은 뒤 OpenJade 폴더를 지우면 됩니다(세이브 백업 잊지 마세요).
 
 ## 설치 프로그램이 하는 일
 
 설치 프로그램은 Windows 기본 PowerShell 스크립트(`patcher\OjKoPatch.ps1`)라 메모장으로 열어 볼 수 있습니다.
 
-- OpenJade 폴더의 `Languages\한국어 (영어 음성)`에 영어 음성판(글자·자막 파일과 Pretendard 글꼴)을 복사합니다.
-- 한국어 음성 파일을 고르면, 그 파일이 맞는지 SHA-256으로 확인하고 `Languages\한국어 (한국어 음성)`에 한국어 음성판과 함께 복사합니다. 고르지 않으면 이 폴더는 만들지 않습니다.
-- `settings.ini`의 `[game] text_language`를 고른 한국어로 바꾸고, 한글 글꼴을 쓰는 `[fonts.한국어 (영어 음성)]`·`[fonts.한국어 (한국어 음성)]` 절을 넣습니다.
+- OpenJade 폴더의 `Languages\Korean (English Voice)`에 영어 음성판(글자·자막 파일과 Pretendard 글꼴)을 복사합니다.
+- 한국어 음성 파일을 고르면, 그 파일이 맞는지 SHA-256으로 확인하고 `Languages\Korean (Korean Voice)`에 한국어 음성판과 함께 복사합니다. 고르지 않으면 이 폴더는 만들지 않습니다.
+- 이전 버전이 쓰던 `Languages\한국어 (영어 음성)`·`Languages\한국어 (한국어 음성)`이 있으면 새 이름으로 옮기고(넣어 둔 한국어 음성 포함), `settings.ini`의 이름도 바꿉니다.
+- `settings.ini`의 `[game] text_language`를 고른 한국어로 바꾸고, 한글 글꼴을 쓰는 `[fonts.Korean (English Voice)]`·`[fonts.Korean (Korean Voice)]` 절을 넣습니다.
 - `[sound] voice_pack` 줄이 있으면 지웁니다(음성이 텍스트 언어를 따라가게). 다른 설정은 바꾸지 않습니다.
 - Steam 실행용 `launch_openjade.bat`을 OpenJade 폴더에 넣습니다(같은 이름의 다른 파일이 있으면 그대로 둡니다).
 - 게임 파일(`prince.bf` 등)은 건드리지 않습니다.
@@ -328,16 +337,16 @@ Steam 게임 폴더(또는 OpenJade 폴더)의 `soundlocal.big`을 고른 경우
 <summary><b>직접 설치하려면 (설치 프로그램 없이)</b></summary>
 
 1. OpenJade를 한 번 실행했다가 끕니다(`settings.ini`가 생깁니다).
-2. OpenJade 폴더에 `Languages\한국어 (영어 음성)` 폴더를 만들고, zip의 `patcher\pack\common`과 `patcher\pack\en_voice` 안의 내용을 모두 복사합니다.
-3. (한국어 음성판) `Languages\한국어 (한국어 음성)` 폴더를 만들고 `patcher\pack\common`과 `patcher\pack\ko_voice`의 내용을 복사한 뒤, 정식판의 `Sound\soundlocal.big`·`soundlocal.fat`을 그 안의 `Sound` 폴더에, `Video\cine_010·110·730·750·820·830.int`를 `Video` 폴더에 복사합니다.
-4. `settings.ini`를 메모장으로 열어 `[game]` 절의 `text_language`를 이렇게 바꿉니다(한국어 음성판은 `Languages/한국어 (한국어 음성)`).
+2. OpenJade 폴더에 `Languages\Korean (English Voice)` 폴더를 만들고, zip의 `patcher\pack\common`과 `patcher\pack\en_voice` 안의 내용을 모두 복사합니다.
+3. (한국어 음성판) `Languages\Korean (Korean Voice)` 폴더를 만들고 `patcher\pack\common`과 `patcher\pack\ko_voice`의 내용을 복사한 뒤, 정식판의 `Sound\soundlocal.big`·`soundlocal.fat`을 그 안의 `Sound` 폴더에, `Video\cine_010·110·730·750·820·830.int`를 `Video` 폴더에 복사합니다.
+4. `settings.ini`를 메모장으로 열어 `[game]` 절의 `text_language`를 이렇게 바꿉니다(한국어 음성판은 `Languages/Korean (Korean Voice)`).
    ```ini
-   text_language = Languages/한국어 (영어 음성)
+   text_language = Languages/Korean (English Voice)
    ```
 5. `[sound]` 절에 `voice_pack = …` 줄이 있으면 지웁니다.
-6. 파일 끝에 아래 내용을 붙여 넣고 **UTF-8**로 저장합니다. 한국어 음성판도 넣었다면 같은 내용을 `[fonts.한국어 (한국어 음성)]`으로 한 번 더 넣습니다.
+6. 파일 끝에 아래 내용을 붙여 넣고 **UTF-8**로 저장합니다. 한국어 음성판도 넣었다면 같은 내용을 `[fonts.Korean (Korean Voice)]`으로 한 번 더 넣습니다.
    ```ini
-   [fonts.한국어 (영어 음성)]
+   [fonts.Korean (English Voice)]
    menu = Pretendard-SemiBold.otf
    menu_size = 1.0
    tutorial = Pretendard-Regular.otf
@@ -349,12 +358,17 @@ Steam 게임 폴더(또는 OpenJade 폴더)의 `soundlocal.big`을 고른 경우
 
 ## 알려진 한계
 
-- **저장 확인 창은 영어** — 샘에서 저장할 때 나오는 "Do you want to save the game? / Yes / No / Repeat vision"은 게임 데이터(`prince.bf`) 안의 문구입니다. OpenJade는 시간의 모래의 이 문구를 8비트 코드 페이지로 읽어 한글을 표시할 수 없어서, 언어 팩으로는 바꿀 수 없습니다.
+- **OpenJade 1.0.0에서는 저장 확인 창이 영어** — 샘에서 저장할 때 나오는 확인 창은 OpenJade 1.1.1부터 번역할 수 있게 되었습니다. 1.0.0에서는 게임 데이터(`prince.bf`) 안의 영어 문구가 나옵니다.
 - **한국어 음성은 들어 있지 않음** — 국내 정식판의 음성 파일(설치 폴더, 또는 뽑아 둔 `Sound`·`Video` 폴더나 zip)이 있어야 '한국어 음성 + 한국어 자막'을 쓸 수 있습니다. 자막은 국내 정식판 더빙에 맞췄습니다.
-- **OpenJade 1.0.0 기준** — OpenJade가 업데이트되어 새 문장이 생기면 그 줄은 영어로 나오거나 자막이 나오지 않을 수 있습니다.
+- **OpenJade 1.1.1 기준** (1.0.0에서도 됨) — OpenJade가 더 업데이트되어 새 문장이 생기면 그 줄은 영어로 나오거나 자막이 나오지 않을 수 있습니다.
 - **검수 상태** — 한국어 음성판은 대사와 자막 싱크 검수를 마쳤습니다. 영어 음성판 번역은 플레이하며 계속 다듬고 있습니다.
 
 ## 바뀐 내용
+
+**v0.9.2 — OpenJade 1.1.1 대응**
+- 언어 폴더 이름을 영어로: `한국어 (한국어 음성)` → `Korean (Korean Voice)`, `한국어 (영어 음성)` → `Korean (English Voice)`. OpenJade 1.1부터 언어 폴더는 영어 이름이어야 하고, 한글 이름은 설정 → 언어 화면에서 글자가 깨져 보임. 이전 버전 위에 설치하면 폴더(넣어 둔 한국어 음성 포함)와 `settings.ini`를 알아서 옮김
+- OpenJade 1.1.1에서 번역할 수 있게 된 저장 확인 창("게임을 저장하시겠습니까?" / 환영 다시 보기)과 새 커스텀 맵 화면의 문장 번역
+- 자막은 v0.9.1과 같음
 
 **v0.9.1 — 한국어 음성판 자막 싱크 검수**
 - 한국어 음성판: 모든 자막의 시작·끝을 더빙 음성과 대조해, 대사보다 일찍 뜨거나 늦게 남던 자막과 음성이 끝나기 전에 사라지던 자막을 고침(영상·컷신·대사 약 190줄). 울림·효과음만 남는 부분은 자막을 일찍 내리고, 외침이 이어지는 장면은 외칠 때마다 따로 띄움. 화자 1줄·문구 1줄 다듬음
